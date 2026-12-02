@@ -1,4 +1,4 @@
-# ClubTrack — Configurable Club Attendance Prototype
+# Attendance App for Clubs
 
 A React/Vite application for managing one club's members, teams, roles, meetings, attendance periods, and attendance reports.
 
