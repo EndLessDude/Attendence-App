@@ -1,0 +1,176 @@
+/* Member profile and clickable member names */
+.member-name-link {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #344158;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: left;
+}
+.member-name-link:hover {
+  color: #4778f5;
+  text-decoration: underline;
+}
+
+.profile-overview {
+  display: grid;
+  gap: 22px;
+}
+.profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.profile-avatar {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: #edf3ff;
+  color: #4778f5;
+  font: 800 17px Manrope;
+}
+.profile-identity h2 {
+  margin: 0;
+  color: #25334a;
+  font: 800 19px Manrope;
+}
+.profile-identity p {
+  margin: 6px 0 0;
+  color: #8d99aa;
+  font-size: 10px;
+}
+.profile-identity p span {
+  padding: 0 5px;
+}
+.profile-assignments {
+  display: grid;
+  gap: 10px;
+  border-top: 1px solid #eef1f5;
+  padding-top: 16px;
+}
+.profile-assignments > b {
+  color: #526177;
+  font-size: 10px;
+}
+.profile-rate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+.profile-rate-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  border: 1px solid #e9edf3;
+  border-radius: 9px;
+  background: #fbfcfe;
+  padding: 14px;
+}
+.profile-rate-card.overall-rate {
+  background: #f4f7ff;
+  border-color: #dce6ff;
+}
+.profile-rate-card span {
+  color: #758399;
+  font-size: 10px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.profile-rate-card strong {
+  color: #253957;
+  font: 800 24px Manrope;
+}
+.profile-rate-card small {
+  color: #9aa5b3;
+  font-size: 9px;
+}
+.history-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 0 0 15px;
+}
+.history-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #78869a;
+  font-size: 9px;
+}
+.history-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 3px;
+}
+.history-dot.attended { background: #2eb985; }
+.history-dot.absent { background: #e16c68; }
+.history-dot.not-required { background: #cbd3df; }
+.meeting-history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+  gap: 9px;
+}
+.history-meeting {
+  min-height: 94px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 10px;
+  overflow: hidden;
+}
+.history-meeting.attended {
+  background: #eaf8f1;
+  border-color: #cceede;
+}
+.history-meeting.absent {
+  background: #fff0ef;
+  border-color: #f7d8d5;
+}
+.history-meeting.not-required {
+  background: #f1f3f6;
+  border-color: #e3e7ed;
+}
+.history-meeting b {
+  color: #45546b;
+  font: 700 10px Manrope;
+}
+.history-meeting span {
+  color: #536178;
+  font-size: 9px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.history-meeting small {
+  margin-top: auto;
+  font-size: 8px;
+  font-weight: 700;
+  color: #738198;
+}
+.history-meeting.attended small { color: #21845f; }
+.history-meeting.absent small { color: #c45854; }
+.history-status {
+  display: inline-flex;
+  border-radius: 20px;
+  padding: 5px 8px;
+  font-size: 8px;
+  font-weight: 700;
+}
+.history-status.attended { background: #e9f8f1; color: #23976e; }
+.history-status.absent { background: #fff0ef; color: #c45854; }
+.history-status.not-required { background: #f0f2f5; color: #7f8b9d; }
+
+@media (max-width: 720px) {
+  .profile-rate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .profile-identity h2 { font-size: 17px; }
+}
+@media (max-width: 420px) {
+  .profile-rate-grid { grid-template-columns: 1fr; }
+  .meeting-history-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
